@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aqua;
+}
+.google-board{
+    background-color: white;
+    min-width: 200px;
+    max-width: 600px;
+    min-height: 50vh;
+    margin: 10rem auto;
+    border-radius: 10px;
+}
+img{
+    width: 300px;
+    display: block;
+    margin:  0 auto;
+}
+input{
+   width: 400px;
+   height: 2rem;
+   margin: -80px auto 0 auto;
+   display: block;
+   border: 1px solid gray;
+   border-radius: 5px;
+   padding: 10px;
+}
+button{
+    background: transparent;
+    padding: 4px;
+    margin: 20px auto 0 auto;
+    border: 1px solid gray;
+    border-radius: 3px;
+   
+    width: 20%;
+}
+.buttons{
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
